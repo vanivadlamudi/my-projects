@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>miniproject</title>
+    
+    <style>
+        *{
+            padding:0;
+            margin:0;
+        }
+        header{
+            padding:20px;
+            background:white;
+            height:50px;
+        }
+        header ul{
+            list-style:none;
+        }
+        header ul li{
+            display:inline;
+        }
+        header ul li a{
+            padding:10px;
+            color:black;
+            background:white;
+            font-size:30px;
+        }
+        .hero{
+            background:linear-gradient;
+            color:white;padding:10px;
+            height:auto;
+            display:grid;
+            grid-template-columns:70% 30%;
+        }
+        .hero div{
+            padding:10px;
+            height:280px;
+            margin:10px;
+            color:black;
+            font-size:30px;
+        }
+        .image img{
+           height:300px;
+           width:300px;
+           border-radius:50%;
+           box-shadow:0px 0px 20px rgb(101,237,221); 
+        }
+        .about{
+           padding:10px;
+           height:auto; 
+           display:grid;
+           grid-template-columns:40% 60%;
+        }
+        .about div{
+            padding:20px;
+            height:400px;
+            margin:10px;
+            font-size:30px;
+        }
+        .about .company-image img{
+           height:400px;
+           width:400px;
+           border-radius:50px;
+           box-shadow:0px 0px 20px rgb(101,237,221);
+        }
+        .projects{
+           padding:10px;
+           height:auto; 
+           display:grid;
+           font-size:30px;
+        }
+        .cards{
+           padding:100px; 
+           background:white;
+           display:flex;
+           gap:20px;
+           justify-content:center;
+        }
+        .cards div{
+           padding:10px;
+           background:rgba(253,255,255,0.902);
+           height:auto;
+           width:350px;
+           border-radius:15px;
+           transition:linear 0.3s;
+           box-shadow:0px 0px 15px gray; 
+           font-size:20px;
+        }
+        .cards div img{
+           height:200px;
+           width:80%;
+           margin:auto;
+           border-radius:15px;
+        }
+        .cards div:hover{
+            transform:scale(1.08,1.08);
+            box-shadow:0px 0px 20px rgb(101,237,221);
+            padding:10px;
+            color:black;
+        }
+        .contact{
+           height:auto;
+           padding:10px; 
+           display:grid;
+           font-size:30px;
+        }
+        .contact form{
+            padding:30px;
+            width:99%;
+            margin:auto;
+            display:grid;
+            font-size:30px;
+            margin-bottom:100px;
+            margin-top:100px;
+        }
+        .contact form input{
+            width:98%;
+            padding:10px;
+            margin-top:10px;
+            font-size:20px;
+        }
+        .contact form textarea{
+            width:98%;
+            height:150px; 
+        }
+        footer{
+            background:black;
+            color:white;
+            font-size:20px;
+            text-align:center;
+            padding:20px;
+        }
+        .menu{
+            font-size:40px;
+            color:white;
+            display:none;
+        }
+        /*mobile responsive*/
+        @media (max-width:468px){
+        header ul li{
+            display:block;
+            margin:20px;
+        }
+        header ul li a{
+            background:none;
+            color:black;
+        }
+        header {
+            height:auto;
+        }
+        .menu{
+            display:block;
+            cursor:pointer;
+        }
+        header ul{
+            display:block;
+        }
+        .active-block{
+            display:block;
+        }
+        .about{
+            display:block;
+        }
+       
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+<!--header part-->
+    <header>
+        <div class="menu">=</div>
+        <ul class="ul_block">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Content</a></li>
+        </ul>
+    </header>
+<!--section part-->
+   <section>
+    <div class="hero">
+      <div class="title">
+        <h2>Hello i am Vani</h2>
+        <h6>I am a fullstack webdeveloper</h6>
+        <p>As a full-stack web developer, you possess a versatile skill set enabling you to build both user-facing front-end interfaces (HTML, CSS, JS, React) and server-side back-end logic (APIs, databases). This role involves managing the entire application lifecycle, from design and coding to debugging and deployment. </p>
+      </div> 
+      <div class="image">
+        <img src="ceo.png"alt="ceo image">
+      </div> 
+    </div>
+<!--about content-->
+    <div class="about">
+        <div class="company-image">
+           <img src="company.jpg"alt="company image"> 
+        </div>
+    <div class="content">  
+    <h2>about</h2> 
+    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+    </div>
+    </div>
+<!--project section-->
+    <div class="projects">
+        <h2>My services</h2>
+        <div class="cards">
+            <div class="card1"><h2>Web Development</h2> <img src="webdevelopment.jpg"alt="webdevelopment image"><p>Full-stack web development involves working on both the front-end and the back-end of a web application, allowing developers to build complete, end-to-end solutions. A full-stack developer manages user interfaces (HTML, CSS, JavaScript frameworks) and server-side logic (languages like Python, Node.js, databases like SQL/NoSQL) to create cohesive web experiences. </p></div>
+            <div class="card2"><h2>Mobile App</h2><img src="mobileapp.jpg"alt="mobileapp image"><p>Mobile application development is the process of creating software for smartphones, tablets, and digital assistants, primarily for Android and iOS platforms. It involves designing user-friendly interfaces, coding , testing, and deploying apps that utilize device-specific features. Key approaches include native, cross-platform, or hybrid development, focusing on delivering high-performance, secure solutions.</p></div>
+            <div class="card3"><h2>Ui/Ux Design</h2><img src="uiuxdesign.png"alt="uiuxdesign image"><p>A UI/UX designer creates user-friendly and visually appealing digital products, focusing on both the User Interface (UI)—how it looks and feels (buttons, colors)—and the User Experience (UX)—the overall journey, logic, and ease of use. They research users, design wireframes and prototypes, conduct usability tests, and collaborate to ensure a seamless experience, making them crucial in app and website development.</p></div>
+        </div>
+    </div>
+<!--contact section-->
+    <div class="contact">
+        <h2>Contact form</h2>
+        <form action=" ">
+            <input type ="text" placeholder="enter your name" id="name"><br>
+            <input type ="email" placeholder="enter your email" id="email"><br>   
+            <input type ="number" placeholder="enter your mobile number" id="mobile number"><br>
+            <textarea></textarea><br>
+            <input type ="submit" value="contact us">
+        </form>
+    </div>
+   </section>
+   <footer><p>&copy</p></footer>
+    </div>
+    <script>
+       
+       
+        var menu=document.querySelector(".menu");
+        var ulblock=document.querySelector(".ul_block");
+        var username=document.getElementById("name");
+        var email=document.getElementById("email");
+        var mobileNo=document.getElementById("mobile number");
+        var msg=document.getElementById("message");
+        menu.addEventListener("click",()=>{
+            ulblock.classlist.toggle("active_block");
+        });
+
+        function sendQuery(){
+            alert(username.value+email.value+mobilenumber.value+ " Query is "+msg.value);
+        }
+
+    </script>
+</body>
+</html>
